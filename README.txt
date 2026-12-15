@@ -24,8 +24,8 @@ GitHub Pages: upload files in this directory to repository root.
 こちらを捨てて利用させていただきます。
 
 万が一にもDonateしたい奇特な方は
-お気持ちの金額を徹子のユニセフに寄付してください。
-証拠は不要です。あなたの良心を信じます。
+お気持ちの金額を徹子さんのユニセフに寄付してください。
+
 
 
 
