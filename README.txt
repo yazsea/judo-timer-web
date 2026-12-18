@@ -22,6 +22,8 @@ GitHub Pages: upload files in this directory to repository root.
 商業利用以外であれば改変はご自由に。
 もっと使い勝手の良いアプリが出来たらお知らせください。
 こちらを捨てて利用させていただきます。
+著作権は放棄しておりません。
+
 
 万が一にもDonateしたい奇特な方は
 お気持ちの金額を徹子さんのユニセフに寄付してください。
