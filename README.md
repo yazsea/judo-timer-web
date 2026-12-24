@@ -13,6 +13,9 @@
 
 
 <p>＜＜＜ 起 動 方 法 ＞＞＞<br/>
+  <a href="https://yazsea.github.io/judo-timer-web/">柔道タイマー</a><br/>
+https://yazsea.github.io/judo-timer-web/<br/>
+  
 ● iPhoneでホーム画面追加、Androidでインストール。←こちらを推奨<br/>
 ● 単体利用: timer_web_b1.74.html または index.html をブラウザで開いて、ボタン以外の場所をタップして全画面にする。（この場合、iPhoneでは全画面に出来ません）</p>
 
